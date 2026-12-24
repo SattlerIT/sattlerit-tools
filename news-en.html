@@ -157,11 +157,13 @@
     .label.vorb  { background: #2980B9; }
     .label.aus   { background: #1E8449; }
     .label.alt   { background: #95A5A6; }
+    .label.gruss { background: #117A65; }
     .post.neu   { border-left-color: #E74C3C; }
     .post.ueber { border-left-color: #CA6F1E; }
     .post.vorb  { border-left-color: #2980B9; }
     .post.aus   { border-left-color: #1E8449; }
     .post.alt   { border-left-color: #95A5A6; }
+    .post.gruss { border-left-color: #117A65; }
 
     .post h2 {
       font-size: 17px;
@@ -274,11 +276,37 @@
          class="post aus"  + <span class="label aus">Outlook</span>
          class="post alt"  + <span class="label alt">Released</span>  (grau)
          class="post alt"  + <span class="label alt">Implemented</span>   (grau, für erledigte Ankündigungen)
+         class="post gruss" + <span class="label gruss">Greetings</span>  (tannengrün, für Festtagsgrüße)
     Wird ein "New"-Beitrag durch neuere Beiträge abgelöst, "neu" an beiden
     Stellen durch "alt" ersetzen und "New" durch "Released".
     Die id (z. B. "smartpack") muss eindeutig sein; auf sie verweist der
     Kasten "Aktuelles" auf der Startseite.
   -->
+
+  <!-- BEITRAG -->
+  <article class="post gruss" id="weihnachten-2026">
+    <div class="post-meta">
+      <span class="label gruss">Greetings</span>
+      <span class="post-date">24 Dec 2026</span>
+    </div>
+    <h2>Merry Christmas and a happy New Year</h2>
+    <p>Our thanks go to everyone who used and tested the S-IT tools this year and improved them with suggestions and translations, and to the editorial teams who featured them. Many of this year's improvements go back to feedback from users.</p>
+    <p>We wish all users a merry Christmas, restful holidays and a happy New Year 2027. Work continues in the new year, among other things with the new interface and the multilingual version of <a href="#usblock">USB-Lock</a>.</p>
+  </article>
+
+  <!-- BEITRAG -->
+  <article class="post neu" id="ssd-check-205">
+    <div class="post-meta">
+      <span class="label neu">New</span>
+      <span class="post-date">24 Dec 2026</span>
+      <a class="post-tool" href="https://sattlerit.github.io/sit-ssd-check/">SSD-Check</a>
+    </div>
+    <h2>SSD-Check 2.0.5 has been released</h2>
+    <p>Version 2.0.5 gives more detailed reasons for its verdicts. The verdict box shows a short reason; the full explanation can be expanded and is also included in the report. A new verdict asks you to keep an eye on a drive where a defect is not proven: error counters of an SSD only count as proof of a defect when other values confirm it. The same applies to a hard disk with write errors but no sector damage.</p>
+    <p>SSD-Check reads more drives: NVMe SSDs also via Windows, plus further USB enclosures and adapters. If an adapter does not respond, the program rates the drive on the values available. A new box shows further recorded values such as maximum temperature, self-tests and vibration.</p>
+    <p>The speed test checks NVMe SSDs with a 1 GB file and four simultaneous requests, and a drive on USB 2 is detected as such. On some SSDs the counter for the amount of data written starts again at zero after about 2.2 TB; SSD-Check detects this and shows the full amount. If CRC errors rise in the history, the program names the cable or the connection as the likely cause. The size check can be cancelled at any time in a controlled way. In the English interface, dates and numbers now use the English format.</p>
+    <p>An update from 2.0 keeps the settings and the history. Our thanks go to all users who tested and sent in suggestions. <a class="more" href="https://sattlerit.github.io/sit-ssd-check/">→ Project page</a></p>
+  </article>
 
   <!-- BEITRAG -->
   <article class="post neu" id="smartpack-31">
@@ -295,9 +323,9 @@
   </article>
 
   <!-- BEITRAG -->
-  <article class="post neu" id="ssd-check-20">
+  <article class="post alt" id="ssd-check-20">
     <div class="post-meta">
-      <span class="label neu">New</span>
+      <span class="label alt">Released</span>
       <span class="post-date">12 Dec 2026</span>
       <a class="post-tool" href="https://sattlerit.github.io/sit-ssd-check/">SSD-Check</a>
     </div>
